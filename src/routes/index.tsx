@@ -209,56 +209,6 @@ function Editorial() {
   );
 }
 
-function Palette() {
-  const colors = [
-    { name: "Oat Milk Beige", hex: "#F5E9DC", style: { background: "#F5E9DC" } },
-    { name: "Warm Sand", hex: "#E6D3C3", style: { background: "#E6D3C3" } },
-    { name: "Muted Sage", hex: "#A8B5A2", style: { background: "#A8B5A2" } },
-    { name: "Soft Charcoal", hex: "#3A3A3A", style: { background: "#3A3A3A" } },
-    { name: "Off White", hex: "#FAF7F2", style: { background: "#FAF7F2" } },
-  ];
-  return (
-    <section className="px-6 md:px-12 py-28 bg-oat/40">
-      <div className="mx-auto max-w-[1400px]">
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16">
-          <div>
-            <div className="text-[10px] tracking-[0.4em] uppercase text-muted-foreground mb-4">
-              02 — Materials & House Palette
-            </div>
-            <h2 className="font-display text-5xl md:text-6xl leading-[1.02] max-w-2xl">
-              The colour of <span className="italic">a quiet morning.</span>
-            </h2>
-          </div>
-          <p className="max-w-sm text-charcoal/75">
-            Five tones, drawn from oats steeping, hand-loomed linen, and the
-            sage growing behind the workshop. Every season returns to them.
-          </p>
-        </div>
-
-        <div className="grid grid-cols-2 md:grid-cols-5 gap-4 md:gap-6">
-          {colors.map((c, i) => (
-            <div key={c.hex} className="group">
-              <div
-                style={c.style}
-                className="aspect-[4/5] border border-border/40 transition-transform duration-700 group-hover:scale-[0.97]"
-              />
-              <div className="mt-4 flex items-baseline justify-between">
-                <div>
-                  <div className="text-[10px] tracking-[0.32em] uppercase text-muted-foreground">
-                    0{i + 1}
-                  </div>
-                  <div className="font-display text-lg mt-1">{c.name}</div>
-                </div>
-                <div className="text-[10px] tracking-[0.2em] text-charcoal/60">{c.hex}</div>
-              </div>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-}
-
 function BrandSystem() {
   const items = [
     {
