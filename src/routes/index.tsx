@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { WhatsAppToggle } from "@/components/WhatsAppToggle";
+import { CardiganShowcase } from "@/components/CardiganShowcase";
 import heroImg from "@/assets/hero-knitwear.jpg";
 import flatlay from "@/assets/flatlay-knit.jpg";
 import knitTexture from "@/assets/knit-texture.jpg";
@@ -35,6 +36,7 @@ function Home() {
       <SiteHeader />
       <Hero />
       <Marquee />
+      <CardiganShowcase />
       <Philosophy />
       <Editorial />
       <Palette />
