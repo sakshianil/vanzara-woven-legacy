@@ -2,29 +2,35 @@ import { createFileRoute } from "@tanstack/react-router";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { WhatsAppToggle } from "@/components/WhatsAppToggle";
-import flatlay from "@/assets/flatlay-knit.jpg";
-import portrait from "@/assets/model-portrait.jpg";
-import knit from "@/assets/knit-texture.jpg";
-import hero from "@/assets/hero-knitwear.jpg";
+import oat from "@/assets/cardigan-oat.jpg";
+import sand from "@/assets/cardigan-sand.jpg";
+import sage from "@/assets/cardigan-sage.jpg";
+import charcoal from "@/assets/cardigan-charcoal.jpg";
+import offwhite from "@/assets/cardigan-offwhite.jpg";
+import rose from "@/assets/cardigan-rose.jpg";
+import terracotta from "@/assets/cardigan-terracotta.jpg";
+import navy from "@/assets/cardigan-navy.jpg";
 
 export const Route = createFileRoute("/collection")({
   head: () => ({
     meta: [
       { title: "Collection — Vanzara Studio" },
       { name: "description", content: "Winter '26 cardigan collection by Vanzara Studio." },
-      { property: "og:image", content: flatlay },
+      { property: "og:image", content: oat },
     ],
   }),
   component: Collection,
 });
 
 const pieces = [
-  { name: "The Oat Cable", code: "VS-26-01", color: "Oat Milk", img: hero },
-  { name: "The Sage V", code: "VS-26-02", color: "Muted Sage", img: portrait },
-  { name: "The Sand Wrap", code: "VS-26-03", color: "Warm Sand", img: flatlay },
-  { name: "The Charcoal Crew", code: "VS-26-04", color: "Soft Charcoal", img: knit },
-  { name: "The Off-White Boxy", code: "VS-26-05", color: "Off White", img: flatlay },
-  { name: "The Sage Long", code: "VS-26-06", color: "Muted Sage", img: portrait },
+  { name: "The Oat Cable", code: "VS-26-01", color: "Oat Milk", hex: "#F5E9DC", img: oat },
+  { name: "The Sand Wrap", code: "VS-26-02", color: "Warm Sand", hex: "#E6D3C3", img: sand },
+  { name: "The Sage Cable", code: "VS-26-03", color: "Muted Sage", hex: "#A8B5A2", img: sage },
+  { name: "The Charcoal Crew", code: "VS-26-04", color: "Soft Charcoal", hex: "#3A3A3A", img: charcoal },
+  { name: "The Off-White Boxy", code: "VS-26-05", color: "Off White", hex: "#FAF7F2", img: offwhite },
+  { name: "The Rose Wrap", code: "VS-26-06", color: "Dusty Rose", hex: "#D4A5A5", img: rose },
+  { name: "The Terracotta Long", code: "VS-26-07", color: "Terracotta", hex: "#B5705A", img: terracotta },
+  { name: "The Indigo V", code: "VS-26-08", color: "Deep Indigo", hex: "#2C3848", img: navy },
 ];
 
 function Collection() {
