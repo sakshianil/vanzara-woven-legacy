@@ -57,22 +57,29 @@ function Collection() {
         <div className="mx-auto max-w-[1400px] grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-10">
           {pieces.map((p, i) => (
             <article key={p.code} className="group">
-              <div className="aspect-[4/5] overflow-hidden bg-oat/40">
+              <div className="aspect-[4/5] overflow-hidden bg-oat/40 flex items-center justify-center">
                 <img
                   src={p.img}
-                  alt={p.name}
+                  alt={`${p.name} cardigan in ${p.color}`}
                   loading="lazy"
-                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  className="w-full h-full object-contain transition-transform duration-700 group-hover:scale-105"
                 />
               </div>
-              <div className="mt-5 flex items-baseline justify-between">
+              <div className="mt-5 flex items-baseline justify-between gap-4">
                 <div>
                   <div className="text-[10px] tracking-[0.32em] uppercase text-muted-foreground">
                     0{i + 1} · {p.code}
                   </div>
                   <div className="font-display text-2xl mt-1">{p.name}</div>
                 </div>
-                <div className="text-xs tracking-[0.2em] text-charcoal/60">{p.color}</div>
+                <div className="flex items-center gap-2">
+                  <span
+                    aria-hidden
+                    className="inline-block w-3 h-3 rounded-full border border-charcoal/15"
+                    style={{ background: p.hex }}
+                  />
+                  <div className="text-xs tracking-[0.2em] text-charcoal/60">{p.color}</div>
+                </div>
               </div>
             </article>
           ))}
