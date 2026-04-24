@@ -3,6 +3,7 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { WhatsAppToggle } from "@/components/WhatsAppToggle";
 import { CardiganShowcase } from "@/components/CardiganShowcase";
+import { ProcessShowcase } from "@/components/ProcessShowcase";
 import heroImg from "@/assets/hero-knitwear.jpg";
 import flatlay from "@/assets/flatlay-knit.jpg";
 import knitTexture from "@/assets/knit-texture.jpg";
@@ -39,7 +40,7 @@ function Home() {
       <CardiganShowcase />
       <Philosophy />
       <Editorial />
-      <Palette />
+      <ProcessShowcase />
       <BrandSystem />
       <Capacity />
       <CTA />
