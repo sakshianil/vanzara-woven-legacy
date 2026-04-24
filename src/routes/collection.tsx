@@ -43,11 +43,12 @@ function Collection() {
             Winter '26
           </div>
           <h1 className="font-display text-6xl md:text-8xl leading-[0.95] mt-6 max-w-3xl">
-            Six cardigans, <span className="italic text-sage">one season.</span>
+            One cardigan, <span className="italic text-sage">eight tones.</span>
           </h1>
           <p className="mt-8 max-w-lg text-charcoal/75 text-lg">
-            Each piece is offered in sizes XS–XXL with minimum orders of 50
-            units per style. Lead time, six weeks.
+            Our signature cable cardigan, offered in sizes XS–XXL across eight
+            house colours. Minimum fifty pieces per style — mix freely within
+            a carton. Lead time, six weeks.
           </p>
         </div>
       </section>
