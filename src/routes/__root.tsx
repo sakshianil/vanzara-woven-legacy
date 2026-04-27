@@ -34,6 +34,12 @@ export const Route = createRootRoute({
       { name: "author", content: "Vanzara Studio" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:title", content: "Vanzara Studio — Knitwear Atelier · Made with care since 1990" },
+      { name: "twitter:title", content: "Vanzara Studio — Knitwear Atelier · Made with care since 1990" },
+      { property: "og:description", content: "B2B ladies cardigan & knitwear atelier from Ludhiana. 1,000 pieces a month, hand-finished, since 1990." },
+      { name: "twitter:description", content: "B2B ladies cardigan & knitwear atelier from Ludhiana. 1,000 pieces a month, hand-finished, since 1990." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/89114136-1bc1-40f9-87ad-78d7ce3ea936/id-preview-ec5ceb94--fa21c13b-9c81-45ab-8d70-be03209c76fa.lovable.app-1777059930688.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/89114136-1bc1-40f9-87ad-78d7ce3ea936/id-preview-ec5ceb94--fa21c13b-9c81-45ab-8d70-be03209c76fa.lovable.app-1777059930688.png" },
     ],
     links: [
       {
